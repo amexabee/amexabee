@@ -11,7 +11,7 @@
 
 ##  Languages and Tools
 
-[![Languages and Tools](https://skillicons.dev/icons?i=javascript,ts,nextjs,react,redux,html,css,java,spring,ruby,rails,matlab,postgres,c,cpp,git,github,jest,bootstrap,tailwind,webpack,vscode,idea)](https://skillicons.dev)
+[![Languages and Tools](https://skillicons.dev/icons?i=py,ts,nextjs,redux,html,css,java,spring,rails,matlab,postgres,cpp)](https://skillicons.dev)
 
 <!-- ![Amanuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=amexabee&show_icons=true&bg_color=00000000) -->
 
