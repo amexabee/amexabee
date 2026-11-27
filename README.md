@@ -25,4 +25,4 @@
     
 ![Top Langs](profile/top-langs.svg)
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amexabee&theme=tokyonight)
+![Amanuel's GitHub stats](https://github-stats-extended.vercel.app/api?username=amexabee&theme=dark&show_icons=true)
