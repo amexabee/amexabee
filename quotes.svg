@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 560 235" width="560" height="235">
+  <title>Random Philosophy Quotes</title>
+  <desc>“Faith is the highest passion in a man.” — Søren Kierkegaard</desc>
+  <rect width="0" height="0">
+    <animate id="clock" attributeName="opacity" from="0" to="0"
+      dur="74.16666666666666s" begin="0s;clock.end" />
+  </rect>
+  <g text-anchor="middle" font-family="monospace" fill="#9566DF">
+    
+    <g visibility="visible">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+0s" dur="5.166666666666666s" />
+      
+      <clipPath id="reveal-0-0">
+        <rect x="0" y="63" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+0s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="97" clip-path="url(#reveal-0-0)"
+        font-size="34">“Faith is the highest</text>
+      <clipPath id="reveal-0-1">
+        <rect x="0" y="106" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+0.55s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="140" clip-path="url(#reveal-0-1)"
+        font-size="34">passion in a man.”</text>
+      <text x="50%" y="172" font-size="23"
+        fill="#9675CF">— Søren Kierkegaard</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+5.166666666666666s" dur="5.583333333333334s" />
+      
+      <clipPath id="reveal-1-0">
+        <rect x="0" y="63" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+5.166666666666666s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="97" clip-path="url(#reveal-1-0)"
+        font-size="34">“Why is there something</text>
+      <clipPath id="reveal-1-1">
+        <rect x="0" y="106" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+5.716666666666666s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="140" clip-path="url(#reveal-1-1)"
+        font-size="34">rather than nothing?”</text>
+      <text x="50%" y="172" font-size="23"
+        fill="#9675CF">— Leibniz</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+10.75s" dur="6.416666666666667s" />
+      
+      <clipPath id="reveal-2-0">
+        <rect x="0" y="41.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+10.75s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="75.5" clip-path="url(#reveal-2-0)"
+        font-size="34">“A being, than which</text>
+      <clipPath id="reveal-2-1">
+        <rect x="0" y="84.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+11.3s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="118.5" clip-path="url(#reveal-2-1)"
+        font-size="34">nothing greater can be</text>
+      <clipPath id="reveal-2-2">
+        <rect x="0" y="127.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+11.85s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="161.5" clip-path="url(#reveal-2-2)"
+        font-size="34">conceived.”</text>
+      <text x="50%" y="193.5" font-size="23"
+        fill="#9675CF">— Anselm</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+17.166666666666668s" dur="6.833333333333333s" />
+      
+      <clipPath id="reveal-3-0">
+        <rect x="0" y="41.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+17.166666666666668s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="75.5" clip-path="url(#reveal-3-0)"
+        font-size="34">“The eternal silence of</text>
+      <clipPath id="reveal-3-1">
+        <rect x="0" y="84.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+17.71666666666667s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="118.5" clip-path="url(#reveal-3-1)"
+        font-size="34">these infinite spaces</text>
+      <clipPath id="reveal-3-2">
+        <rect x="0" y="127.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+18.26666666666667s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="161.5" clip-path="url(#reveal-3-2)"
+        font-size="34">frightens me.”</text>
+      <text x="50%" y="193.5" font-size="23"
+        fill="#9675CF">— Blaise Pascal</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+24s" dur="5s" />
+      
+      <clipPath id="reveal-4-0">
+        <rect x="0" y="84.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+24s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="118.5" clip-path="url(#reveal-4-0)"
+        font-size="34">“Whatsoever is, is.”</text>
+      <text x="50%" y="150.5" font-size="23"
+        fill="#9675CF">— after Parmenides</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+29s" dur="5s" />
+      
+      <clipPath id="reveal-5-0">
+        <rect x="0" y="63" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+29s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="97" clip-path="url(#reveal-5-0)"
+        font-size="34">“Philosophy begins in</text>
+      <clipPath id="reveal-5-1">
+        <rect x="0" y="106" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+29.55s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="140" clip-path="url(#reveal-5-1)"
+        font-size="34">wonder.”</text>
+      <text x="50%" y="172" font-size="23"
+        fill="#9675CF">— Plato</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+34s" dur="9s" />
+      
+      <clipPath id="reveal-6-0">
+        <rect x="0" y="20" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+34s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="54" clip-path="url(#reveal-6-0)"
+        font-size="34">“Upon those who step into</text>
+      <clipPath id="reveal-6-1">
+        <rect x="0" y="63" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+34.55s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="97" clip-path="url(#reveal-6-1)"
+        font-size="34">the same rivers,</text>
+      <clipPath id="reveal-6-2">
+        <rect x="0" y="106" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+35.1s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="140" clip-path="url(#reveal-6-2)"
+        font-size="34">different and again</text>
+      <clipPath id="reveal-6-3">
+        <rect x="0" y="149" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+35.65s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="183" clip-path="url(#reveal-6-3)"
+        font-size="34">different waters flow.”</text>
+      <text x="50%" y="215" font-size="23"
+        fill="#9675CF">— Heraclitus</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+43s" dur="5s" />
+      
+      <clipPath id="reveal-7-0">
+        <rect x="0" y="63" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+43s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="97" clip-path="url(#reveal-7-0)"
+        font-size="34">“All men by nature desire</text>
+      <clipPath id="reveal-7-1">
+        <rect x="0" y="106" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+43.55s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="140" clip-path="url(#reveal-7-1)"
+        font-size="34">to know.”</text>
+      <text x="50%" y="172" font-size="23"
+        fill="#9675CF">— Aristotle</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+48s" dur="8.833333333333332s" />
+      
+      <clipPath id="reveal-8-0">
+        <rect x="0" y="20" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+48s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="54" clip-path="url(#reveal-8-0)"
+        font-size="34">“You have made us for</text>
+      <clipPath id="reveal-8-1">
+        <rect x="0" y="63" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+48.55s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="97" clip-path="url(#reveal-8-1)"
+        font-size="34">Yourself, and our hearts</text>
+      <clipPath id="reveal-8-2">
+        <rect x="0" y="106" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+49.1s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="140" clip-path="url(#reveal-8-2)"
+        font-size="34">are restless until they</text>
+      <clipPath id="reveal-8-3">
+        <rect x="0" y="149" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+49.65s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="183" clip-path="url(#reveal-8-3)"
+        font-size="34">rest in You.”</text>
+      <text x="50%" y="215" font-size="23"
+        fill="#9675CF">— Augustine</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+56.83333333333333s" dur="7s" />
+      
+      <clipPath id="reveal-9-0">
+        <rect x="0" y="41.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+56.83333333333333s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="75.5" clip-path="url(#reveal-9-0)"
+        font-size="34">“Grace, coming to a</text>
+      <clipPath id="reveal-9-1">
+        <rect x="0" y="84.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+57.383333333333326s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="118.5" clip-path="url(#reveal-9-1)"
+        font-size="34">nature, does not destroy</text>
+      <clipPath id="reveal-9-2">
+        <rect x="0" y="127.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+57.93333333333333s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="161.5" clip-path="url(#reveal-9-2)"
+        font-size="34">but perfects it.”</text>
+      <text x="50%" y="193.5" font-size="23"
+        fill="#9675CF">— Thomas Aquinas</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+63.83333333333333s" dur="5s" />
+      
+      <clipPath id="reveal-10-0">
+        <rect x="0" y="84.5" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+63.83333333333333s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="118.5" clip-path="url(#reveal-10-0)"
+        font-size="34">“Cogito, ergo sum.”</text>
+      <text x="50%" y="150.5" font-size="23"
+        fill="#9675CF">— René Descartes</text>
+    </g>
+    <g visibility="hidden">
+      <set attributeName="visibility" to="hidden" begin="clock.begin" />
+      <set attributeName="visibility" to="visible"
+        begin="clock.begin+68.83333333333333s" dur="5.333333333333334s" />
+      
+      <clipPath id="reveal-11-0">
+        <rect x="0" y="63" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+68.83333333333333s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="97" clip-path="url(#reveal-11-0)"
+        font-size="34">“The unexamined life is</text>
+      <clipPath id="reveal-11-1">
+        <rect x="0" y="106" width="560" height="43">
+          <animate attributeName="width" from="0" to="560" dur="0.65s"
+            begin="clock.begin+69.38333333333333s" fill="freeze" />
+        </rect>
+      </clipPath>
+      <text x="50%" y="140" clip-path="url(#reveal-11-1)"
+        font-size="34">not worth living.”</text>
+      <text x="50%" y="172" font-size="23"
+        fill="#9675CF">— Socrates</text>
+    </g>
+  </g>
+</svg>
