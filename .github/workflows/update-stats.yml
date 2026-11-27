@@ -16,23 +16,22 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Generate Top Languages Card
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          username: amexabee
+          options: "username=amexabee&theme=dark&layout=compact"
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-          theme: dark
-          layout: compact
+          fail_on_error: true
 
       - name: Generate Stats Card
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          username: amexabee
+          options: "username=amexabee&theme=dark"
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-          theme: dark
+          fail_on_error: true
 
       - name: Commit generated files
         run: |
