@@ -4,7 +4,8 @@
   <img src="./mygif.gif" alt="Profile animation" />
 </div>
 
-<h3 align="center">Random Philosophy Quotes</h3>
+
+<h2 align="center">Random Philosophy Quotes</h2>
 
 <!-- quotes:start -->
 <p align="center">
