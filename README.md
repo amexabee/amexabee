@@ -1,13 +1,8 @@
-<p align="center">
-  <h1 align="center">Hello there 👋 Nice to meet you <h1>
-</p>
+<h1 align="center">Hello there 👋 Nice to meet you</h1>
 
- <div align="center" width="50">
-  <img align="center" alt="GIF" src="./mygif.gif" />
+<div align="center">
+  <img src="./mygif.gif" alt="Profile animation" />
 </div>
- <p align="center">
- <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&color=6622cc&size=40&width=800&height=100&lines=Welcome+to+My+Workspace;I'm+a+Software+Developer" alt="Typing SVG" /></a>
-</p>
 
 ##  Languages and Tools
 
