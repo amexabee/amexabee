@@ -4,6 +4,9 @@
   <img src="./mygif.gif" alt="Profile animation" />
 </div>
 
+<!-- quotes:start -->
+<!-- quotes:end -->
+
 ##  Languages and Tools
 
 [![Languages and Tools](https://skillicons.dev/icons?i=py,ts,nextjs,redux,html,css,java,spring,rails,matlab,postgres,cpp)](https://skillicons.dev)
